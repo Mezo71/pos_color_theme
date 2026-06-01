@@ -1,0 +1,193 @@
+body.pos-color-theme-enabled .pos,
+:root.pos-color-theme-enabled .pos {
+    --pos-theme-primary-local: var(--pos-theme-primary, #175C56);
+    --pos-theme-secondary-local: var(--pos-theme-secondary, #4C8FD9);
+    --pos-theme-text-local: var(--pos-theme-text, #FFFFFF);
+}
+
+body.pos-color-theme-enabled .pos .pos-topheader,
+body.pos-color-theme-enabled .pos .navbar,
+body.pos-color-theme-enabled .pos .o_pos_navbar,
+body.pos-color-theme-enabled .pos .rightpane-header,
+body.pos-color-theme-enabled .pos .leftpane .pads .control-buttons,
+:root.pos-color-theme-enabled .pos .pos-topheader,
+:root.pos-color-theme-enabled .pos .navbar,
+:root.pos-color-theme-enabled .pos .o_pos_navbar,
+:root.pos-color-theme-enabled .pos .rightpane-header,
+:root.pos-color-theme-enabled .pos .leftpane .pads .control-buttons {
+    background-color: var(--pos-theme-primary-local) !important;
+    color: var(--pos-theme-text-local) !important;
+}
+
+body.pos-color-theme-enabled .pos .pos-topheader > .button,
+body.pos-color-theme-enabled .pos .pos-topheader > button,
+body.pos-color-theme-enabled .pos .navbar > .button,
+body.pos-color-theme-enabled .pos .navbar > button,
+body.pos-color-theme-enabled .pos .o_pos_navbar > .button,
+body.pos-color-theme-enabled .pos .o_pos_navbar > button,
+:root.pos-color-theme-enabled .pos .pos-topheader > .button,
+:root.pos-color-theme-enabled .pos .pos-topheader > button,
+:root.pos-color-theme-enabled .pos .navbar > .button,
+:root.pos-color-theme-enabled .pos .navbar > button,
+:root.pos-color-theme-enabled .pos .o_pos_navbar > .button,
+:root.pos-color-theme-enabled .pos .o_pos_navbar > button {
+    color: var(--pos-theme-text-local) !important;
+}
+
+body.pos-color-theme-enabled .pos .pos-topheader input,
+body.pos-color-theme-enabled .pos .pos-topheader select,
+body.pos-color-theme-enabled .pos .pos-topheader textarea,
+body.pos-color-theme-enabled .pos .pos-topheader .form-control,
+body.pos-color-theme-enabled .pos .pos-topheader .search-box,
+body.pos-color-theme-enabled .pos .navbar input,
+body.pos-color-theme-enabled .pos .navbar select,
+body.pos-color-theme-enabled .pos .navbar textarea,
+body.pos-color-theme-enabled .pos .navbar .form-control,
+body.pos-color-theme-enabled .pos .navbar .search-box,
+body.pos-color-theme-enabled .pos .o_pos_navbar input,
+body.pos-color-theme-enabled .pos .o_pos_navbar select,
+body.pos-color-theme-enabled .pos .o_pos_navbar textarea,
+body.pos-color-theme-enabled .pos .o_pos_navbar .form-control,
+body.pos-color-theme-enabled .pos .o_pos_navbar .search-box,
+:root.pos-color-theme-enabled .pos .pos-topheader input,
+:root.pos-color-theme-enabled .pos .pos-topheader select,
+:root.pos-color-theme-enabled .pos .pos-topheader textarea,
+:root.pos-color-theme-enabled .pos .pos-topheader .form-control,
+:root.pos-color-theme-enabled .pos .pos-topheader .search-box,
+:root.pos-color-theme-enabled .pos .navbar input,
+:root.pos-color-theme-enabled .pos .navbar select,
+:root.pos-color-theme-enabled .pos .navbar textarea,
+:root.pos-color-theme-enabled .pos .navbar .form-control,
+:root.pos-color-theme-enabled .pos .navbar .search-box,
+:root.pos-color-theme-enabled .pos .o_pos_navbar input,
+:root.pos-color-theme-enabled .pos .o_pos_navbar select,
+:root.pos-color-theme-enabled .pos .o_pos_navbar textarea,
+:root.pos-color-theme-enabled .pos .o_pos_navbar .form-control,
+:root.pos-color-theme-enabled .pos .o_pos_navbar .search-box {
+    background-color: #ffffff !important;
+    color: #172033 !important;
+}
+
+body.pos-color-theme-enabled .pos .pos-topheader .btn-light,
+body.pos-color-theme-enabled .pos .pos-topheader .btn-secondary,
+body.pos-color-theme-enabled .pos .pos-topheader .btn-outline-secondary,
+body.pos-color-theme-enabled .pos .pos-topheader .bg-white,
+body.pos-color-theme-enabled .pos .pos-topheader .cashier-name,
+body.pos-color-theme-enabled .pos .pos-topheader .status-buttons button,
+body.pos-color-theme-enabled .pos .navbar .btn-light,
+body.pos-color-theme-enabled .pos .navbar .btn-secondary,
+body.pos-color-theme-enabled .pos .navbar .btn-outline-secondary,
+body.pos-color-theme-enabled .pos .navbar .bg-white,
+body.pos-color-theme-enabled .pos .navbar .cashier-name,
+body.pos-color-theme-enabled .pos .navbar .status-buttons button,
+body.pos-color-theme-enabled .pos .o_pos_navbar .btn-light,
+body.pos-color-theme-enabled .pos .o_pos_navbar .btn-secondary,
+body.pos-color-theme-enabled .pos .o_pos_navbar .btn-outline-secondary,
+body.pos-color-theme-enabled .pos .o_pos_navbar .bg-white,
+body.pos-color-theme-enabled .pos .o_pos_navbar .cashier-name,
+body.pos-color-theme-enabled .pos .o_pos_navbar .status-buttons button,
+:root.pos-color-theme-enabled .pos .pos-topheader .btn-light,
+:root.pos-color-theme-enabled .pos .pos-topheader .btn-secondary,
+:root.pos-color-theme-enabled .pos .pos-topheader .btn-outline-secondary,
+:root.pos-color-theme-enabled .pos .pos-topheader .bg-white,
+:root.pos-color-theme-enabled .pos .pos-topheader .cashier-name,
+:root.pos-color-theme-enabled .pos .pos-topheader .status-buttons button,
+:root.pos-color-theme-enabled .pos .navbar .btn-light,
+:root.pos-color-theme-enabled .pos .navbar .btn-secondary,
+:root.pos-color-theme-enabled .pos .navbar .btn-outline-secondary,
+:root.pos-color-theme-enabled .pos .navbar .bg-white,
+:root.pos-color-theme-enabled .pos .navbar .cashier-name,
+:root.pos-color-theme-enabled .pos .navbar .status-buttons button,
+:root.pos-color-theme-enabled .pos .o_pos_navbar .btn-light,
+:root.pos-color-theme-enabled .pos .o_pos_navbar .btn-secondary,
+:root.pos-color-theme-enabled .pos .o_pos_navbar .btn-outline-secondary,
+:root.pos-color-theme-enabled .pos .o_pos_navbar .bg-white,
+:root.pos-color-theme-enabled .pos .o_pos_navbar .cashier-name,
+:root.pos-color-theme-enabled .pos .o_pos_navbar .status-buttons button {
+    background-color: #ffffff !important;
+    border-color: rgba(23, 32, 51, 0.18) !important;
+    color: #172033 !important;
+}
+
+body.pos-color-theme-enabled .pos .pos-topheader .btn-light *,
+body.pos-color-theme-enabled .pos .pos-topheader .btn-secondary *,
+body.pos-color-theme-enabled .pos .pos-topheader .btn-outline-secondary *,
+body.pos-color-theme-enabled .pos .pos-topheader .bg-white *,
+body.pos-color-theme-enabled .pos .pos-topheader .cashier-name *,
+body.pos-color-theme-enabled .pos .pos-topheader .status-buttons button *,
+body.pos-color-theme-enabled .pos .navbar .btn-light *,
+body.pos-color-theme-enabled .pos .navbar .btn-secondary *,
+body.pos-color-theme-enabled .pos .navbar .btn-outline-secondary *,
+body.pos-color-theme-enabled .pos .navbar .bg-white *,
+body.pos-color-theme-enabled .pos .navbar .cashier-name *,
+body.pos-color-theme-enabled .pos .navbar .status-buttons button *,
+body.pos-color-theme-enabled .pos .o_pos_navbar .btn-light *,
+body.pos-color-theme-enabled .pos .o_pos_navbar .btn-secondary *,
+body.pos-color-theme-enabled .pos .o_pos_navbar .btn-outline-secondary *,
+body.pos-color-theme-enabled .pos .o_pos_navbar .bg-white *,
+body.pos-color-theme-enabled .pos .o_pos_navbar .cashier-name *,
+body.pos-color-theme-enabled .pos .o_pos_navbar .status-buttons button *,
+:root.pos-color-theme-enabled .pos .pos-topheader .btn-light *,
+:root.pos-color-theme-enabled .pos .pos-topheader .btn-secondary *,
+:root.pos-color-theme-enabled .pos .pos-topheader .btn-outline-secondary *,
+:root.pos-color-theme-enabled .pos .pos-topheader .bg-white *,
+:root.pos-color-theme-enabled .pos .pos-topheader .cashier-name *,
+:root.pos-color-theme-enabled .pos .pos-topheader .status-buttons button *,
+:root.pos-color-theme-enabled .pos .navbar .btn-light *,
+:root.pos-color-theme-enabled .pos .navbar .btn-secondary *,
+:root.pos-color-theme-enabled .pos .navbar .btn-outline-secondary *,
+:root.pos-color-theme-enabled .pos .navbar .bg-white *,
+:root.pos-color-theme-enabled .pos .navbar .cashier-name *,
+:root.pos-color-theme-enabled .pos .navbar .status-buttons button *,
+:root.pos-color-theme-enabled .pos .o_pos_navbar .btn-light *,
+:root.pos-color-theme-enabled .pos .o_pos_navbar .btn-secondary *,
+:root.pos-color-theme-enabled .pos .o_pos_navbar .btn-outline-secondary *,
+:root.pos-color-theme-enabled .pos .o_pos_navbar .bg-white *,
+:root.pos-color-theme-enabled .pos .o_pos_navbar .cashier-name *,
+:root.pos-color-theme-enabled .pos .o_pos_navbar .status-buttons button * {
+    color: #172033 !important;
+}
+
+body.pos-color-theme-enabled .pos .button.primary,
+body.pos-color-theme-enabled .pos button.primary,
+body.pos-color-theme-enabled .pos .btn-primary,
+body.pos-color-theme-enabled .pos .control-button.highlight,
+body.pos-color-theme-enabled .pos .control-button.btn-primary,
+body.pos-color-theme-enabled .pos .payment-screen .button.next,
+body.pos-color-theme-enabled .pos .validation-button,
+:root.pos-color-theme-enabled .pos .button.primary,
+:root.pos-color-theme-enabled .pos button.primary,
+:root.pos-color-theme-enabled .pos .btn-primary,
+:root.pos-color-theme-enabled .pos .control-button.highlight,
+:root.pos-color-theme-enabled .pos .control-button.btn-primary,
+:root.pos-color-theme-enabled .pos .payment-screen .button.next,
+:root.pos-color-theme-enabled .pos .validation-button {
+    background-color: var(--pos-theme-primary-local) !important;
+    border-color: var(--pos-theme-primary-local) !important;
+    color: var(--pos-theme-text-local) !important;
+}
+
+body.pos-color-theme-enabled .pos .selected,
+body.pos-color-theme-enabled .pos .active,
+body.pos-color-theme-enabled .pos .paymentline.selected,
+body.pos-color-theme-enabled .pos .category-button.selected,
+body.pos-color-theme-enabled .pos .orderline.selected,
+:root.pos-color-theme-enabled .pos .selected,
+:root.pos-color-theme-enabled .pos .active,
+:root.pos-color-theme-enabled .pos .paymentline.selected,
+:root.pos-color-theme-enabled .pos .category-button.selected,
+:root.pos-color-theme-enabled .pos .orderline.selected {
+    border-color: var(--pos-theme-secondary-local) !important;
+}
+
+body.pos-color-theme-enabled .pos .badge,
+body.pos-color-theme-enabled .pos .number-char,
+body.pos-color-theme-enabled .pos .order-button.selected,
+body.pos-color-theme-enabled .pos .screen .top-content .button.highlight,
+:root.pos-color-theme-enabled .pos .badge,
+:root.pos-color-theme-enabled .pos .number-char,
+:root.pos-color-theme-enabled .pos .order-button.selected,
+:root.pos-color-theme-enabled .pos .screen .top-content .button.highlight {
+    background-color: var(--pos-theme-secondary-local) !important;
+    color: var(--pos-theme-text-local) !important;
+}

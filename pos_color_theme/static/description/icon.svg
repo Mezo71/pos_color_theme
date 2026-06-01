@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="POS Color Theme icon">
+  <rect width="128" height="128" rx="24" fill="#175c56"/>
+  <rect x="24" y="28" width="80" height="56" rx="10" fill="#ffffff"/>
+  <rect x="34" y="40" width="60" height="12" rx="4" fill="#4c8fd9"/>
+  <rect x="34" y="60" width="26" height="12" rx="4" fill="#52a884"/>
+  <rect x="68" y="60" width="26" height="12" rx="4" fill="#c6a15b"/>
+  <circle cx="42" cy="98" r="8" fill="#ffffff"/>
+  <circle cx="64" cy="98" r="8" fill="#4c8fd9"/>
+  <circle cx="86" cy="98" r="8" fill="#c6a15b"/>
+</svg>

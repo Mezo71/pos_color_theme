@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-label="Open POS settings">
+  <rect width="1000" height="600" fill="#eef2f7"/>
+  <rect x="60" y="50" width="880" height="500" rx="18" fill="#ffffff" stroke="#d9e0ea"/>
+  <rect x="60" y="50" width="880" height="72" rx="18" fill="#714b67"/>
+  <text x="100" y="96" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">2. Open POS Settings</text>
+  <rect x="100" y="160" width="250" height="300" rx="14" fill="#eef2f7"/>
+  <text x="132" y="210" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033">Point of Sale</text>
+  <text x="132" y="260" font-family="Arial, sans-serif" font-size="21" fill="#61708a">Configuration</text>
+  <rect x="130" y="285" width="170" height="48" rx="8" fill="#ffffff" stroke="#d9e0ea"/>
+  <text x="176" y="316" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172033">Settings</text>
+  <path d="M360 310 H510" stroke="#b8c2d1" stroke-width="5" stroke-dasharray="12 12"/>
+  <path d="M510 310 l-20 -14 m20 14 l-20 14" fill="none" stroke="#b8c2d1" stroke-width="5" stroke-linecap="round"/>
+  <rect x="540" y="160" width="320" height="300" rx="14" fill="#ffffff" stroke="#d9e0ea"/>
+  <text x="585" y="218" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#172033">Settings</text>
+  <rect x="585" y="255" width="230" height="54" rx="9" fill="#ffffff" stroke="#b8c2d1"/>
+  <text x="610" y="290" font-family="Arial, sans-serif" font-size="19" fill="#61708a">POS: Main Shop</text>
+  <text x="100" y="500" font-family="Arial, sans-serif" font-size="20" fill="#172033">Go to Point of Sale > Configuration > Settings, then choose the POS configuration you want to color.</text>
+</svg>
