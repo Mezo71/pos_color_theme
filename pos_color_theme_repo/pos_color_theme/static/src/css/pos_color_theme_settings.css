@@ -1,0 +1,85 @@
+.o_pos_theme_palette_legend {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    max-width: 760px;
+}
+
+.o_pos_theme_palette_card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 48px;
+    padding: 9px 11px;
+    border: 1px solid #d8dee9;
+    border-radius: 6px;
+    background: #fff;
+    color: #1f2937;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.o_pos_theme_pair {
+    display: inline-flex;
+    width: 46px;
+    height: 26px;
+    overflow: hidden;
+    flex: 0 0 auto;
+    border: 1px solid rgba(15, 23, 42, 0.14);
+    border-radius: 6px;
+}
+
+.o_pos_theme_main,
+.o_pos_theme_sub {
+    display: block;
+    width: 50%;
+    height: 100%;
+}
+
+.o_pos_theme_palette_teal_blue .o_pos_theme_main {
+    background: #175c56;
+}
+
+.o_pos_theme_palette_teal_blue .o_pos_theme_sub {
+    background: #4c8fd9;
+}
+
+.o_pos_theme_palette_navy_cyan .o_pos_theme_main {
+    background: #263d63;
+}
+
+.o_pos_theme_palette_navy_cyan .o_pos_theme_sub {
+    background: #4fa6a8;
+}
+
+.o_pos_theme_palette_slate_emerald .o_pos_theme_main {
+    background: #2f3e46;
+}
+
+.o_pos_theme_palette_slate_emerald .o_pos_theme_sub {
+    background: #52a884;
+}
+
+.o_pos_theme_palette_indigo_violet .o_pos_theme_main {
+    background: #45416d;
+}
+
+.o_pos_theme_palette_indigo_violet .o_pos_theme_sub {
+    background: #8b7cc3;
+}
+
+.o_pos_theme_palette_green_lime .o_pos_theme_main {
+    background: #315c45;
+}
+
+.o_pos_theme_palette_green_lime .o_pos_theme_sub {
+    background: #8fae69;
+}
+
+.o_pos_theme_palette_rose_amber .o_pos_theme_main {
+    background: #5e4b56;
+}
+
+.o_pos_theme_palette_rose_amber .o_pos_theme_sub {
+    background: #c6a15b;
+}
