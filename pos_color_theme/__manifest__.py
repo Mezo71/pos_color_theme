@@ -31,10 +31,7 @@ primary buttons, selected states, and accent highlights.
         ],
     },
     "images": [
-        "static/description/banner.svg",
-        "static/description/before_after.svg",
-        "static/description/settings_palette.svg",
-        "static/description/pos_result.svg",
+        "static/description/banner.png",
     ],
     "license": "OPL-1",
     "installable": True,
